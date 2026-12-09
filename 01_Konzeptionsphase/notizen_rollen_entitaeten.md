@@ -4,7 +4,8 @@
 
 ## 1. Entscheidung Datenbanksystem
 
-**Gewählt: PostgreSQL (+ PostGIS), Oberfläche pgAdmin oder DBeaver** *(noch zu bestätigen)*
+**Gewählt: PostgreSQL 19 + PostGIS 3.7, Oberfläche pgAdmin 4**
+(installiert am 09.12.2026, Testdatenbank `buchtausch` angelegt, PostGIS-Erweiterung aktiviert)
 
 - **Kartensuche:** PostGIS kann Standorte als Geodaten speichern und Abfragen wie „Bücher im Umkreis von 2 km“ direkt in SQL beantworten (`ST_DWithin`).
 - **Standardnähe:** PostgreSQL hält sich eng an den SQL-Standard (CHECK-Constraints, eigene Datentypen, `ENUM`, Zeitbereiche) – gut für eine saubere Modellierung und Dokumentation.
